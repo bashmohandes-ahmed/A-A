@@ -1,13 +1,13 @@
 :root {
-  --main-blue: #009FFD;
-  --main-dark: #2A2A72;
+  --main-blue: #b45309;
+  --main-dark: #33241a;
   --main-orange: #FFA400;
   --main-pink: #E900FF;
   --text: #232332;
-  --bg: #f5f8fd;
-  --white: #fff;
+  --bg: #f3ead9;
+  --white: #fbf3e4;
   --radius: 18px;
-  --shadow: 0 3px 22px 0 #222e5017;
+  --shadow: 0 3px 22px 0 #3a2a1a17;
 }
 
 .bg-home {
@@ -71,7 +71,7 @@ nav a::after {
 }
 nav a:hover {
   color: var(--main-blue);
-  text-shadow: 0 2px 12px #009FFD60;
+  text-shadow: 0 2px 12px #b4530960;
   letter-spacing: 1.2px;
 }
 nav a:hover::after {
@@ -84,7 +84,7 @@ nav a:hover::after {
 }
 
 .hero {
-  background: rgba(42,42,114,0.87);
+  background: rgba(51,36,26,0.92);
   color: var(--white);
   min-height: 520px;
   display: flex;
@@ -120,7 +120,7 @@ nav a:hover::after {
 .hero-content p {
   font-size: 1.15rem;
   margin-bottom: 26px;
-  color: #f8f8fa;
+  color: #fbf3e4;
 }
 .cta-btn {
   display: inline-block;
@@ -132,7 +132,7 @@ nav a:hover::after {
   border-radius: 8px;
   font-size: 1.12rem;
   text-decoration: none;
-  box-shadow: 0 3px 14px #009FFD22;
+  box-shadow: 0 3px 14px #b4530922;
   margin-bottom: 22px;
   margin-top: 8px;
   transition: background 0.18s, color 0.18s;
@@ -158,7 +158,7 @@ nav a:hover::after {
 }
 .stats span:last-child {
   font-size: 1rem;
-  color: #e2eafc;
+  color: #f0dfc4;
 }
 .hero-img {
   flex: 1 1 320px;
@@ -169,7 +169,7 @@ nav a:hover::after {
   width: 340px;
   max-width: 98vw;
   border-radius: 20px 20px 80px 20px;
-  box-shadow: 0 8px 36px #222e5022;
+  box-shadow: 0 8px 36px #3a2a1a22;
   animation: fadein 1.1s;
 }
 @keyframes fadein {
@@ -179,10 +179,10 @@ nav a:hover::after {
 
 .section {
   padding: 64px 0 54px 0;
-  background: rgba(255,255,255,0.90);
+  background: rgba(251,243,228,0.94);
 }
 .section.alt {
-  background: rgba(240,248,255,0.93);
+  background: rgba(246,236,221,0.95);
 }
 .centered {
   text-align: center;
@@ -198,7 +198,7 @@ nav a:hover::after {
   width: 320px;
   max-width: 95vw;
   border-radius: 24px 70px 24px 24px;
-  box-shadow: 0 3px 24px #2A2A7215;
+  box-shadow: 0 3px 24px #33241a15;
 }
 .about-content {
   min-width: 260px;
@@ -235,7 +235,7 @@ nav a:hover::after {
 .service-card {
   background: var(--white);
   border-radius: 18px;
-  box-shadow: 0 3px 22px #009FFD17;
+  box-shadow: 0 3px 22px #b4530917;
   padding: 38px 22px 28px 22px;
   flex: 1 1 220px;
   min-width: 230px;
@@ -256,7 +256,7 @@ nav a:hover::after {
 }
 .service-card:hover {
   transform: scale(1.04) translateY(-8px);
-  box-shadow: 0 10px 36px #2A2A7222;
+  box-shadow: 0 10px 36px #33241a22;
   opacity: 1;
   color: var(--main-blue);
   text-decoration: none;
@@ -270,7 +270,7 @@ nav a:hover::after {
   margin-bottom: 10px;
 }
 .service-card p {
-  color: #444d6b;
+  color: #5c4a36;
   font-size: 1rem;
   margin: 0;
 }
@@ -300,10 +300,10 @@ nav a:hover::after {
 .contact-form textarea {
   padding: 12px 16px;
   border-radius: 9px;
-  border: 1.5px solid #c9bedf;
+  border: 1.5px solid #d8c3a5;
   font-size: 1.04rem;
   font-family: inherit;
-  background: #f7f5fa;
+  background: #fffaf0;
   transition: border 0.18s;
 }
 .contact-form input:focus,
@@ -319,7 +319,7 @@ nav a:hover::after {
   border: none;
   border-radius: 8px;
   font-size: 1.07rem;
-  box-shadow: 0 2px 8px #009FFD22;
+  box-shadow: 0 2px 8px #b4530922;
   width: 60%;
   max-width: 200px;
   margin: 8px 0 0 0;
@@ -332,7 +332,7 @@ nav a:hover::after {
   color: var(--main-dark);
 }
 .contact-info {
-  color: #444d6b;
+  color: #5c4a36;
   font-size: 1rem;
   margin-top: 12px;
 }
@@ -349,7 +349,7 @@ nav a:hover::after {
   width: 320px;
   max-width: 95vw;
   border-radius: 60px 24px 24px 24px;
-  box-shadow: 0 3px 24px #2A2A7215;
+  box-shadow: 0 3px 24px #33241a15;
 }
 
 footer {
@@ -409,4 +409,13 @@ footer {
     min-width: 0;
     padding: 24px 8px 18px 8px;
   }
+}
+
+/* Accessible finishing touches */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid #b45309; outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .animate-on-visible { opacity: 1 !important; transform: none !important; }
 }
