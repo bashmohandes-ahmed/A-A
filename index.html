@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <title>A&A Software Services</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A&A Software Services — custom software, web and mobile apps, cloud and DevOps, and consulting.">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,7 +13,7 @@
     <div class="container nav-flex">
       <div class="logo">
         <svg width="36" height="36" viewBox="0 0 50 50" fill="none">
-          <circle cx="25" cy="25" r="25" fill="#009FFD"/>
+          <circle cx="25" cy="25" r="25" fill="#b45309"/>
           <text x="13" y="32" font-size="22" font-family="Inter" font-weight="900" fill="white">A&amp;A</text>
         </svg>
         <span class="logo-text">A&amp;A</span>
@@ -38,21 +39,21 @@
         <a href="#contact" class="cta-btn">Get Started</a>
         <div class="stats">
           <div>
-            <span>50+</span>
-            <span>Projects</span>
+            <span>4</span>
+            <span>Service lines</span>
           </div>
           <div>
-            <span>20+</span>
-            <span>Countries</span>
+            <span>Web · Mobile · Cloud</span>
+            <span>Platforms</span>
           </div>
           <div>
-            <span>100%</span>
-            <span>Satisfaction</span>
+            <span>End-to-end</span>
+            <span>Design to deployment</span>
           </div>
         </div>
       </div>
       <div class="hero-img">
-        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80" alt="Global software development team">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80" alt="Global software development team" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
@@ -60,7 +61,7 @@
   <section id="about" class="section">
     <div class="container about-container">
       <div class="about-img">
-        <img src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=600&q=80" alt="Teamwork">
+        <img src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=600&q=80" alt="Teamwork" loading="lazy" decoding="async">
       </div>
       <div class="about-content">
         <h2>Who We Are</h2>
@@ -82,22 +83,22 @@
     <div class="container">
       <h2 class="centered">Our Services</h2>
       <div class="service-cards">
-        <a class="service-card animate-on-visible" href="#">
-          <div class="service-icon"><svg width="36" height="36" fill="none"><circle cx="18" cy="18" r="18" fill="#009FFD"/><path d="M11 25l7-7 7 7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <a class="service-card animate-on-visible" href="#contact">
+          <div class="service-icon"><svg width="36" height="36" fill="none"><circle cx="18" cy="18" r="18" fill="#b45309"/><path d="M11 25l7-7 7 7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
           <h3>Custom Software</h3>
           <p>Tailored systems & apps for any need, from idea to deployment.</p>
         </a>
-        <a class="service-card animate-on-visible" href="#">
-          <div class="service-icon"><svg width="36" height="36" fill="none"><circle cx="18" cy="18" r="18" fill="#2A2A72"/><rect x="11" y="11" width="14" height="14" rx="3" fill="#fff"/><rect x="14" y="14" width="8" height="8" rx="2" fill="#009FFD"/></svg></div>
+        <a class="service-card animate-on-visible" href="#contact">
+          <div class="service-icon"><svg width="36" height="36" fill="none"><circle cx="18" cy="18" r="18" fill="#33241a"/><rect x="11" y="11" width="14" height="14" rx="3" fill="#fff"/><rect x="14" y="14" width="8" height="8" rx="2" fill="#b45309"/></svg></div>
           <h3>Web & Mobile Apps</h3>
           <p>Modern, secure, and beautiful applications built for all platforms.</p>
         </a>
-        <a class="service-card animate-on-visible" href="#">
+        <a class="service-card animate-on-visible" href="#contact">
           <div class="service-icon"><svg width="36" height="36" fill="none"><circle cx="18" cy="18" r="18" fill="#FFA400"/><path d="M12 18h12M18 12v12" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></div>
           <h3>Cloud & DevOps</h3>
           <p>Scalable cloud solutions, CI/CD, and infrastructure you can trust.</p>
         </a>
-        <a class="service-card animate-on-visible" href="#">
+        <a class="service-card animate-on-visible" href="#contact">
           <div class="service-icon"><svg width="36" height="36" fill="none"><circle cx="18" cy="18" r="18" fill="#E900FF"/><path d="M13 23l5-5 5 5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
           <h3>Consulting</h3>
           <p>Expert guidance to optimize your strategy, technology, and growth.</p>
@@ -112,14 +113,17 @@
         <h2>Contact Us</h2>
         <p>Ready for world-class software? Let’s talk about your project now.</p>
         <!-- رسالة الشكر تظهر بعد الإرسال -->
-        <div id="thankYouMsg" style="display:none; background:#e6f9e4; color:#197d2b; border-radius:8px; padding:18px 12px; margin-bottom:18px; font-size:1.1em; font-weight:600; text-align:center;">
+        <div id="thankYouMsg" role="status" aria-live="polite" style="display:none; background:#e6f9e4; color:#197d2b; border-radius:8px; padding:18px 12px; margin-bottom:18px; font-size:1.1em; font-weight:600; text-align:center;">
           Thank you for contacting us.<br>
           We will send you the response as soon as possible!
         </div>
         <form id="contactForm" class="contact-form" action="https://formsubmit.co/ahmedusamaofficial1@gmail.com" method="POST">
-          <input type="text" name="name" placeholder="Your Name" required>
-          <input type="email" name="email" placeholder="Your Email" required>
-          <textarea name="message" placeholder="How can we help you?" rows="4" required></textarea>
+          <label class="sr-only" for="contactName">Your name</label>
+          <input type="text" id="contactName" name="name" placeholder="Your Name" autocomplete="name" required>
+          <label class="sr-only" for="contactEmail">Your email</label>
+          <input type="email" id="contactEmail" name="email" placeholder="Your Email" autocomplete="email" required>
+          <label class="sr-only" for="contactMessage">How can we help you?</label>
+          <textarea id="contactMessage" name="message" placeholder="How can we help you?" rows="4" required></textarea>
           <button type="submit">Send Message</button>
         </form>
         <p class="contact-info">
@@ -127,7 +131,7 @@
         </p>
       </div>
       <div class="contact-img">
-        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80" alt="Contact Team">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80" alt="Contact Team" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
