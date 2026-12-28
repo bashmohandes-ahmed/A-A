@@ -7,7 +7,9 @@ HTML, CSS and JavaScript. No build step, no framework, nothing to install.
 ## What's here
 
 - `index.html` — hero, about, services and contact sections with a
-  working contact form (thank-you confirmation on submit)
+  working contact form (posts to FormSubmit; the thank-you message only
+  appears after the endpoint accepts the message, failures are reported
+  inline and the typed text is kept)
 - `style.css` — layout, responsive breakpoints and scroll animations
 - `main.js` — interaction and reveal-on-scroll behaviour
 
@@ -22,7 +24,7 @@ python3 -m http.server 8000
 
 ## Author
 
-Ahmed Farag — https://bashmohandes-ahmed.github.io/
+Ahmed Farag — https://bashmohandes-ahmedgithubio.vercel.app
 
 ## License
 
